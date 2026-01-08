@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <img src="bulboff.gif" id="im" onclick="change()" alt="">
+ <script>
+    function change(){
+        if(document.getElementById('im').getAttribute('src')=='bulbon.gif'){
+            document.getElementById('im').setAttribute('src','bulboff.gif')
+        }
+        else{
+            document.getElementById('im').setAttribute('src','bulbon.gif')
+        }
+    }
+ </script>
+</body>
+</html>
